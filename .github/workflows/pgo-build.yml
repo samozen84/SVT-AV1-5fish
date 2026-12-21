@@ -2,9 +2,6 @@ name: pgo-build
 on: workflow_dispatch
 # on: push # testing only
 
-permissions:
-  contents: write
-
 jobs:
   tag:
     runs-on: "ubuntu-latest"
